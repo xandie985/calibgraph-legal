@@ -29,6 +29,8 @@ All app state is stored solely within your Atlassian site's **Forge Key-Value St
 
 CalibGraph does **not** transmit customer data outside Atlassian's infrastructure, does **not** sell or share data with third parties, and does **not** train any machine-learning models on your content.
 
+**Optional AI features (Forge LLM):** When a user clicks **AI second opinion**, CalibGraph sends the page text (up to 12,000 characters) and a summary of the spec change to a Claude model hosted by Atlassian. When a user clicks **Draft a change**, it sends the quoted sentence and the spec change. Any names or emails typed in that text are included. CalibGraph does not add account IDs or decision history to what it sends. Suggestions, quotes and drafts are saved in Atlassian-hosted app storage. Each draft is stored with the account ID of the user who requested it and can't be used after 30 minutes. AI never decides a status. If a user approves a draft, the page is updated and CalibGraph's normal rules check it again. Jira administrators can turn these features off.
+
 ## 4. Access Control & Security
 
 - Read checks respect the calling user's Jira and Confluence permissions so restricted page titles are not exposed to unauthorized viewers.
