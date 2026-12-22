@@ -40,7 +40,14 @@ CalibGraph does **not** transmit customer data outside Atlassian's infrastructur
 
 ## 5. Rovo Integration
 
-CalibGraph provides a read-only Rovo agent (`CalibGraph Analyst`) and skill backed by four read-only actions (`get-spec-ripple`, `check-release-gate`, `get-spec-diff`, `verify-audit-chain`). All Rovo actions run inside Atlassian's platform and check the calling user's access permissions.
+CalibGraph provides a Rovo agent (`CalibGraph Analyst`) and skill with six actions:
+
+- **Five actions don't change Jira or Confluence content:** `get-spec-ripple`, `check-release-gate`, `get-spec-diff`, `verify-audit-chain` and `preview-owner-tasks`.
+- **One action creates Jira tasks:** `create-owner-tasks` creates the re-check tasks shown in a preview. The agent is instructed to call it only after the user confirms.
+
+Each task can include the owner's name, links to the affected items and their status, and is assigned to the owner where possible. Each preview is saved in Atlassian-hosted app storage with the account ID of the user who requested it. Only that user can use it, only once, and not after it expires.
+
+The actions run inside Atlassian's platform and check the calling user's access permissions. Messages typed to the agent are processed by Atlassian Rovo.
 
 ## 6. Data Retention & Deletion
 
