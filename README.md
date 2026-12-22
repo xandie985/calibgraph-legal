@@ -1,6 +1,15 @@
-# CalibGraph — Legal Documents
+# CalibGraph
 
-Public legal documentation for **CalibGraph**, an Atlassian Forge app for Jira and Confluence (App ID: `ari:cloud:ecosystem::app/a5f6f528-7739-42cf-acbb-509dfb74f7e0`).
+**CalibGraph** is an Atlassian Forge app for Jira and Confluence (App ID: `ari:cloud:ecosystem::app/a5f6f528-7739-42cf-acbb-509dfb74f7e0`).
+
+## Try CalibGraph
+
+- **Demo video (2 min 28 s):** https://www.youtube.com/watch?v=Os4taudDGyg
+- **Install:** [Install CalibGraph on your Atlassian site](https://developer.atlassian.com/console/install/a5f6f528-7739-42cf-acbb-509dfb74f7e0?signature=AYABeD9mIViZ%2FJ1QWoYcNeGEDlIAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBVqEIVraB%2BPAUzb0i5D3x0wAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDNkEAfABQeSTQZqR3QIBEIA7Sg75AA6fNQDR0K8jpNDrGGwkFWc0EYEK%2Ft1vnLy1R7JIZprao9On0W7SVfbYoZRx8Sxj7GBayceC1icAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGPluEMs%2FN%2F8xsjnGQannc0AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMDN8kmII6iEHs%2F55AAgEQgDsGnS6Ie5g4dGIMmOo5WmG43ApAtP1GZOwWuNPfx3M34afXhYEzrI%2FXBSb3bL3yNeU4sKPSkGPth5u%2BVgAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAWc86Remlh7yjcKMAaTZPbkAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxjMbiofCbZkuwHMnQCARCAO3WoOF7cDDQlrYUJaHjXgaCwGio%2Fs82FuXGuYr8YZbhDFYvT1MPPhKFAqKxVGxhWeMAa6rJdn5ubfr1%2FAgAAAAAMAAAQAAAAAAAAAAAAAAAAAODnldy6%2B6ICM%2FFv%2FIcKCwL%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKx%2FaVqn3uP7Xl8IT1YTgmjNwBLa6bHw0%2FxpIPRx8eYkJ0%2FhHV4YRNLih2uDdhlrda4z8OgUvHfmd5DRUWpSQVk4fY%3D&product=jira&product=confluence) (short link: https://tinyurl.com/sxandie-calib-graph)
+
+Tick **Confluence** as well as Jira when you install. The demo needs both.
+
+## Legal documents
 
 - [Privacy Policy](./PRIVACY.md)
 - [Terms of Use](./TERMS.md)
